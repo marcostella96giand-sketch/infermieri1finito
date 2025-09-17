@@ -1,0 +1,34 @@
+{
+  "subjects": [
+    {
+      "id": "anatomia",
+      "name": "Anatomia",
+      "docs": [
+        {
+          "title": "Appunti di Anatomia - Capitolo 1",
+          "url": "https://www.rd.usda.gov/sites/default/files/pdf-sample_0.pdf"
+        }
+      ]
+    },
+    {
+      "id": "igiene",
+      "name": "Igiene",
+      "docs": [
+        {
+          "title": "Appunti Igiene",
+          "url": "https://www.w3.org/TR/2013/NOTE-WCAG20-TECHS-20130905/working-examples/PDF20/table.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fondamenti",
+      "name": "Fondamenti di Infermieristica",
+      "docs": [
+        {
+          "title": "Schema Fondamenti",
+          "url": "https://s24.q4cdn.com/216390268/files/doc_downloads/test.pdf"
+        }
+      ]
+    }
+  ]
+}
